@@ -1,0 +1,6 @@
+avatar.webp
+favicon.svg
+logo.svg
+home_banner_light.webp
+home_banner_dark.webp
+open_graph.webp
